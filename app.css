@@ -1,0 +1,162 @@
+@import url('https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700&display=swap');
+
+h4 {
+  font-family: "Prompt", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+h3 {
+  font-family: "Prompt", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+}
+
+h2 {
+  font-family: "Prompt", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  text-align: center;
+  position: relative;
+}
+h2::after {
+
+    content: "";
+    width: 300px;
+    height: 4px;
+    background: #00bcd4;
+    display: block;
+    margin: 8px auto;
+    border-radius: 10px;
+
+}
+
+h1 {
+  font-family: "Prompt", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  text-align: center;
+
+}
+
+.bmi-table{
+  width: 600px;
+  margin-top: 15px;
+  margin: auto;
+  border-collapse: collapse;
+  font-family: "Prompt", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  text-align: center;
+}
+
+.bmi-table th,
+.bmi-table td {
+  border: 2px solid #ddd;
+  padding: 8px;
+  text-align: center;
+}
+
+.bmi-table th{
+  background-color: #18c1c7;
+  color: white;
+}
+
+
+.box {
+  background-color: rgb(248, 248, 248);
+  border-radius: 15px;
+  width: 350px;
+  height: auto;
+
+  padding: 25px;
+  margin: auto;
+
+  box-shadow: 0 5px 7px rgba(0, 0, 0, 0.15);
+}
+
+button {
+  font-family: "Prompt", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 16px;
+
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0 15px 0;
+  border: none;
+  border-radius: 100px;
+  background-color: #17d5dc;
+
+  outline: none;
+  border-color: #defbff;
+  box-shadow: 0 0 5px rgba(1, 154, 174, 0.5);
+
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #18c1c7;
+  transition: 0.3s;
+}
+
+input,
+select {
+  font-family: "Prompt", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 14px;
+
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0 15px 0;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+}
+
+input:focus
+select:focus {
+  outline: none;
+  border-color: #00bcd4;
+  box-shadow: 0 0 5px rgba(0,188,212,0.5);
+
+}
+
+
+#result,
+#resultBMR,
+#resultTDEE {
+  display: none;
+  margin-top: 15px;
+  padding: 12px;
+  border-radius: 12px;
+  background-color: #efeef1;
+  text-align: center;
+  font-weight: 600;
+
+}
+
+.info-btn{
+  width: 95px;
+  text-align: left;
+  background: none;
+  border:none;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.info-box{
+  display: none;
+  margin-top: 10px;
+  padding: 12px;
+  background-color: #f0f0f0;
+  border-radius: 10px;
+  font-size: 14px;
+  line-height: 2;
+}
+
+/* {
+border: 1px solid red;
+}

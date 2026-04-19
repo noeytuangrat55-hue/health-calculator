@@ -1,0 +1,156 @@
+<head>
+    <title>เว็บคำนวณสุขภาพ</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="app.css">
+    <style></style>
+
+    
+</head>
+
+<body>
+    <script src="app.js"></script>
+    <h1 style="color: rgb(77, 77, 77)">โปรแกรมคำนวณ BMI BMR TDEE </h1>
+    <h2>โปรแกรมคำนวณค่าดัชนีมวลกาย BMI</h2>
+    <div class="box">
+        <label>
+            <h3>น้ำหนัก (kg.)</h3>
+        </label>
+        <input type="number" id="weight">
+
+
+        <label>
+            <h3>ส่วนสูง (cm.)</h3>
+        </label>
+        <input type="number" id="height">
+
+        <button onclick="calculateBMI()">คำนวณ</button>
+
+        <h3 id="result"></h3>
+    </div>
+
+    <table class="bmi-table">
+        <tr>ฺ
+            <th>BMI</th>
+            <th>เกณฑ์</th>
+        </tr>
+        <tr>
+            <td>ต่ำกว่า 18.5</td>
+            <td>น้ำหนักต่ำกว่าเกณฑ์</td>
+        </tr>
+        <tr>
+            <td>18.5 - 22.9</td>
+            <td>น้ำหนักสมส่วน</td>
+        <tr>
+        <tr>
+            <td>23 - 24.9</td>
+            <td>น้ำหนักเกินมาตรฐาน</td>
+        </tr>
+        <tr>
+            <td>25+</td>
+            <td>โรคอ้วน</td>
+        </tr>
+
+    </table>
+    <button class="info-btn" onclick="toggleBMIInfo()">
+        <span id="arrowBMI">></span>
+        BMI คือ
+    </button>
+    <div id="bmi-info" class="info-box">
+        BMI (Body Mass Index) คือค่าดัชนีมวลกายสากลที่ใช้ประเมินความสมดุลของน้ำหนักตัวเมื่อเทียบกับส่วนสูง
+        เพื่อคัดกรองภาวะผอม ปกติ อ้วน หรืออ้วนมาก
+    </div>
+
+
+
+    <h2>โปรแกรมคำนวณ BMR</h2>
+
+
+    <div class="box">
+        <label>
+            <h3>เพศ</h3>
+        </label>
+        <select id="sex">
+            <option value="men">ผู้ชาย</option>
+            <option value="girl">ผู้หญิง</option>
+        </select>
+
+        <label>
+            <h3>อายุ</h3>
+        </label>
+        <input type="number" id="ageBMR">
+
+        <label>
+            <h3>ส่วนสูง(cm.)</h3>
+        </label>
+        <input type="number" id="heightBMR">
+
+        <label>
+            <h3>น้ำหนัก(kg.)</h3>
+        </label>
+        <input type="number" id="weightBMR">
+
+        <button onclick="calculateBMR()">คำนวณ</button>
+        <h3 id="resultBMR"></h3>
+    </div>
+
+    <button class="info-btn" onclick="toggleBMRInfo()">
+        <span id="arrowBMR">></span>
+        BMR คือ
+    </button>
+    <div id="bmr-info" class="info-box">
+        BMR (Basal Metabolic Rate) คือ อัตราการเผาผลาญพลังงานขั้นพื้นฐานในชีวิตประจำวัน
+        หรือจำนวนแคลอรี่ต่ำสุดที่ร่างกายต้องการเพื่อดำรงชีวิต
+    </div>
+
+
+
+    <h2>โปรแกรมคำนวณ TDEE</h2>
+    <div class="box">
+        <label>
+            <h3>เพศ</h3>
+        </label>
+        <select id="sexTDEE">
+            <option value="mentdee">ผู้ชาย</option>
+            <option value="girltdee">ผู้หญิง</option>
+        </select>
+
+        <label>
+            <h3>อายุ</h3>
+        </label>
+        <input type="number" id="ageTDEE">
+
+        <label>
+            <h3>ส่วนสูง(cm.)</h3>
+        </label>
+        <input type="number" id="heightTDEE">
+
+        <label>
+            <h3>น้ำหนัก(kg.)</h3>
+        </label>
+        <input type="number" id="weightTDEE">
+
+        <select id="activity">
+            <option value="1">ไม่ออกกำลังกายเลย/นั่งทำงานประจำ</option>
+            <option value="2">ออกกำลังกายเบาๆ (1-3 วัน/สัปดาห์)</option>
+            <option value="3">ออกกำลังกายปานกลาง (3-5 วัน/สัปดาห์)</option>
+            <option value="4">ออกกำลังกายหนัก (6-7 วัน/สัปดาห์)</option>
+            <option value="5">หนักมาก (นักกีฬา/ทำงานใช้แรง)</option>
+        </select>
+
+        <button onclick="calculateTDEE()">คำนวณ</button>
+        <h3 id="resultTDEE"></h3>
+    </div>
+
+
+    <button class="info-btn" onclick="toggleTDEEInfo()">
+        <span id="arrowTDEE"> > </span>
+        TDEE คือ
+    </button>
+    <div id="tdee-info" class="info-box">
+        พลังงานทั้งหมดที่ร่างกายเผาผลาญใน 1 วัน รวมพลังงานที่ใช้ในการหายใจ
+        /ทำงานของอวัยวะพื้นฐาน (BMR) กิจกรรมระหว่างวัน และการออกกำลังกาย มีหน่วยเป็นกิโลแคลอรี
+    </div>
+</body>
